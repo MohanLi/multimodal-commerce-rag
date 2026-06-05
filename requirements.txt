@@ -1,0 +1,16 @@
+# Multimodal (CLIP) RAG chatbot for e-commerce.
+# Python 3.10+. Notebooks developed on Google Colab (T4 GPU for embedding, CPU OK for the rest).
+# NumPy is pinned < 2 because faiss-cpu 1.8.0 wheels are not compatible with NumPy 2.x.
+
+numpy<2
+faiss-cpu==1.8.0
+transformers==4.44.2          # CLIP ViT-B/32 encoder
+torch>=2.1
+Pillow==10.4.0
+pandas==2.2.2
+groq==0.13.0                  # Llama-3.3-70B inference
+rank-bm25==0.2.2
+streamlit==1.39.0
+python-dotenv==1.0.1
+matplotlib>=3.8
+tqdm>=4.66
